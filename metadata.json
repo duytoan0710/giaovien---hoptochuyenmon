@@ -1,0 +1,5 @@
+{
+  "name": "luồng giáo viên - Họp chuyên môn",
+  "description": "An application for school members to select their role and access role-specific features. This initial version provides the role selection interface.",
+  "requestFramePermissions": []
+}
